@@ -1,0 +1,1271 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handmade Sarling | باقات ورد يدوية الصنع - كتالوج</title>
+    <meta name="description" content="متجر سارلنغ لتصميم وبيع باقات الورد الستان والفوم والصناعي">
+    
+    <!-- خط تجوال من جوجل لتحسين القراءة -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ========== المتغيرات والألوان ========== */
+        :root {
+            --primary-green: #2d6a4f;
+            --dark-green: #1b4332;
+            --light-green: #d8f3dc;
+            --accent-pink: #d4a373;
+            --dark-pink: #b5835a;
+            --soft-cream: #fefae0;
+            --text-dark: #2d3e2f;
+            --text-light: #5a6e5d;
+            --white: #faedcd;
+            --card-bg: #fefae0e6;
+            --shadow-soft: 0 8px 25px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 15px 35px rgba(0, 0, 0, 0.2);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius-lg: 25px;
+            --radius-md: 18px;
+            --radius-sm: 12px;
+            --star-gold: #ffc107;
+            --star-gray: #e4e5e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-image: url('images/8.png');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.8;
+            padding: 20px;
+            overflow-x: hidden;
+            font-size: 16px;
+        }
+
+        /* ========== تحسين الفقرات <p> ========== */
+        p {
+            font-size: 1.15rem;
+            color: #1a2520;
+            line-height: 2.2;
+            margin: 15px 0;
+            text-align: center;
+            font-weight: 400;
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.3px;
+        }
+
+        p strong {
+            color: var(--dark-green);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .info-section p, 
+        .catalog-section p, 
+        .reviews-section p {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 15px 20px;
+            border-radius: var(--radius-sm);
+            border-right: 3px solid var(--accent-pink);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--light-green);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-green);
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: var(--dark-green);
+            text-align: center;
+            font-size: 2.8rem;
+            margin: 30px 0;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+            border-bottom: 3px solid var(--accent-pink);
+            padding-bottom: 15px;
+            animation: fadeInDown 0.8s ease-out;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        h2 {
+            color: var(--primary-green);
+            text-align: center;
+            font-size: 2rem;
+            margin: 40px 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            animation: fadeIn 0.6s ease-out;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        h2 i {
+            color: var(--accent-pink);
+            font-size: 1.5rem;
+            animation: pulse 2s infinite;
+        }
+
+        h3 {
+            color: var(--dark-green);
+            text-align: center;
+            font-size: 1.5rem;
+            margin: 30px 0 20px;
+            background: rgba(45, 106, 79, 0.1);
+            backdrop-filter: blur(5px);
+            padding: 12px 25px;
+            border-radius: var(--radius-md);
+            border-right: 4px solid var(--accent-pink);
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            padding: 12px 35px;
+            text-decoration: none;
+            border-radius: 35px;
+            margin: 20px auto;
+            font-weight: bold;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(45, 106, 79, 0.3);
+            border: none;
+            cursor: pointer;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1.05rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(45, 106, 79, 0.4);
+        }
+
+        /* ========== النموذج ========== */
+        form {
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            max-width: 550px;
+            margin: 30px auto;
+            padding: 35px;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border: 1px solid var(--accent-pink);
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 8px;
+            color: var(--dark-green);
+            font-weight: 600;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1.05rem;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid var(--accent-pink);
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.7);
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: var(--transition);
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+        }
+
+        input[type="reset"] {
+            background: linear-gradient(135deg, #b5835a, #9c6644);
+        }
+
+        /* ========== أقسام المعلومات ========== */
+        .info-section {
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: var(--radius-md);
+            border-right: 4px solid var(--accent-pink);
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* ========== المودال ========== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .modal-content img {
+            max-width: 100%;
+            max-height: 85vh;
+            border-radius: var(--radius-md);
+            border: 3px solid var(--accent-pink);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            background: var(--accent-pink);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ========== الكتالوج ========== */
+        .catalog-section {
+            background: rgba(254, 250, 205, 0.3);
+            backdrop-filter: blur(5px);
+            border-radius: var(--radius-lg);
+            padding: 35px 25px;
+            margin: 40px 0;
+            border: 1px solid var(--accent-pink);
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin: 30px 0;
+        }
+
+        .filter-btn {
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            color: var(--dark-green);
+            border: 1px solid var(--accent-pink);
+            padding: 10px 22px;
+            border-radius: 35px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: var(--transition);
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 28px;
+            margin: 20px 0;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid var(--accent-pink);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-image {
+            position: relative;
+            overflow: hidden;
+            height: 270px;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, var(--accent-pink), var(--dark-pink));
+            color: white;
+            padding: 5px 14px;
+            border-radius: 25px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: var(--dark-green);
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .product-category {
+            font-size: 0.85rem;
+            color: var(--primary-green);
+            display: inline-block;
+            background: rgba(45, 106, 79, 0.15);
+            padding: 3px 14px;
+            border-radius: 20px;
+            margin: 8px 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .product-price {
+            font-size: 1.35rem;
+            font-weight: bold;
+            color: var(--dark-pink);
+            margin: 10px 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .product-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 10px 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .btn-order {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 40px 0;
+        }
+
+        .page-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--accent-pink);
+            padding: 8px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .page-btn.active {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+        }
+
+        .products-count {
+            text-align: center;
+            font-size: 1.1rem;
+            margin: 15px 0;
+            font-weight: bold;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        /* ========== قسم التقييم بالنجوم ========== */
+        .reviews-section {
+            background: rgba(254, 250, 205, 0.3);
+            backdrop-filter: blur(5px);
+            border-radius: var(--radius-lg);
+            padding: 35px 25px;
+            margin: 40px 0;
+            border: 1px solid var(--accent-pink);
+        }
+
+        .rating-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .stars-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            direction: ltr;
+        }
+
+        .star {
+            font-size: 3.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--star-gray);
+        }
+
+        .star:hover,
+        .star.active {
+            color: var(--star-gold);
+            transform: scale(1.1);
+        }
+
+        .star.selected {
+            color: var(--star-gold);
+        }
+
+        .rating-text {
+            font-size: 1.2rem;
+            margin: 15px 0;
+            color: var(--dark-green);
+            font-weight: bold;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .rating-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-green);
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .review-form {
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--accent-pink);
+        }
+
+        .review-form input,
+        .review-form textarea {
+            width: 100%;
+            margin: 10px 0;
+            padding: 12px;
+            border: 2px solid var(--accent-pink);
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.7);
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .submit-review-btn {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            margin-top: 10px;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .reviews-list {
+            max-width: 700px;
+            margin: 30px auto;
+        }
+
+        .review-item {
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--accent-pink);
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .review-name {
+            font-weight: bold;
+            color: var(--dark-green);
+            font-size: 1.1rem;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .review-stars {
+            color: var(--star-gold);
+            font-size: 1rem;
+        }
+
+        .review-date {
+            color: var(--text-light);
+            font-size: 0.8rem;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .review-comment {
+            color: var(--text-dark);
+            margin-top: 10px;
+            line-height: 1.6;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .average-rating {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-md);
+        }
+
+        .big-stars {
+            font-size: 2rem;
+            color: var(--star-gold);
+            letter-spacing: 5px;
+        }
+
+        .video-section {
+            background: rgba(254, 250, 205, 0.3);
+            backdrop-filter: blur(5px);
+            border-radius: var(--radius-lg);
+            padding: 35px 25px;
+            margin: 40px 0;
+            border: 1px solid var(--accent-pink);
+        }
+
+        .video-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 30px auto;
+        }
+
+        .video-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            background: var(--card-bg);
+            padding: 10px;
+            border: 1px solid var(--accent-pink);
+        }
+
+        .video-wrapper:hover {
+            transform: scale(1.03);
+        }
+
+        video {
+            display: block;
+            width: 220px;
+            height: 420px;
+            object-fit: cover;
+            border-radius: var(--radius-sm);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .alert {
+            padding: 15px 20px;
+            border-radius: var(--radius-sm);
+            margin: 15px 0;
+            display: none;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+        }
+
+        .alert.success {
+            background: #d4edda;
+            color: #155724;
+            display: block;
+        }
+
+        .alert.error {
+            background: #f8d7da;
+            color: #721c24;
+            display: block;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            p { font-size: 1.05rem; }
+            .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+            .product-image { height: 220px; }
+            video { width: 160px; height: 320px; }
+            .star { font-size: 2.5rem; }
+        }
+
+        /* تنسيق الحاوية لضبط العناصر بجانب بعضها */
+        .file-upload-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 10px;
+            font-family: 'Tajawal', sans-serif;
+            flex-wrap: wrap;
+        }
+
+        /* إخفاء زر الرفع الأصلي القبيح */
+        .file-input {
+            display: none;
+        }
+
+        /* تنسيق الزر الجديد */
+        .custom-file-btn {
+            background-color: #2d5a4e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 2px solid #2d5a4e;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        /* تأثير عند مرور الماوس */
+        .custom-file-btn:hover {
+            background-color: transparent;
+            color: #2d5a4e;
+        }
+
+        /* تنسيق نص اسم الملف */
+        .file-name {
+            color: #666;
+            font-size: 0.95rem;
+            font-style: italic;
+            font-family: 'Tajawal', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <img src="" alt="معاينة الصورة" id="modalImage">
+        </div>
+    </div>
+
+    <h1> HANDMADE SARLING </h1>
+    
+    <p><strong>نحن في SARLING متخصصون في تصميم وبيع باقات الورد الستان - الفوم - الصناعي<br>نسعى لتقديم أجمل وأفخم باقات الورد لعملائنا الكرام</strong></p>
+
+    <!-- ========== كتالوج المنتجات ========== -->
+    <div class="catalog-section">
+        <h2><i class="fas fa-book-open"></i> كتالوج المنتجات</h2>
+        <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="all"> الكل</button>
+            <button class="filter-btn" data-filter="satin"> ستان</button>
+            <button class="filter-btn" data-filter="foam"> فوم</button>
+            <button class="filter-btn" data-filter="artificial"> صناعي</button>
+            <button class="filter-btn" data-filter="neon"> نيون</button>
+            <button class="filter-btn" data-filter="eid"> عيدية</button>
+            <button class="filter-btn" data-filter="memory"> تذكارية</button>
+            <button class="filter-btn" data-filter="wedding"> زفاف</button>
+        </div>
+        
+        <div class="products-count" id="productsCount"> عرض 0 منتج </div>
+        <div class="catalog-grid" id="catalogGrid"></div>
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <!-- ========== الفيديوهات ========== -->
+    <div class="video-section">
+        <h2><i class="fas fa-video"></i> فيديوهات المنتجات</h2>
+        <div class="video-grid">
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20250921-WA0025.jpg">
+                    <source src="ved.mp3/WhatsApp Video 2025-12-27 at 11.03.59 PM.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20251114-WA0160.jpg">
+                    <source src="ved.mp3/بلي.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20251015-WA0002.jpg">
+                    <source src="ved.mp3/unique__flowers__ - 7622789793461685525.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20251122-WA0024.jpg">
+                    <source src="ved.mp3/Download (12).mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/WhatsApp Image 2026-01-10 at 11.27.15 PM (1).jpeg">
+                    <source src="ved.mp3/Download (7).mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20251130-WA0375.jpg">
+                    <source src="ved.mp3/Download (10).mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/IMG-20251030-WA0009.jpg">
+                    <source src="ved.mp3/Download.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+            <div class="video-wrapper">
+                <video controls loop muted preload="metadata" poster="images/ad40943007b5ccb1b634aa05d9682875.jpg">
+                    <source src="ved.mp3/jemy_store_ - 7597940062516530439.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو
+                </video>
+            </div>
+        </div>
+    </div>
+
+<!-- ========== نموذج الطلب ========== -->
+    <h1>📋 اطلبي باقتك الآن</h1>
+    <div id="formAlert" class="alert"></div>
+    
+    
+    <form id="orderForm">
+        <h2><i class="fas fa-clipboard-list"></i> بيانات الطلب</h2>
+        <label> اسم العميل *</label>
+        <input type="text" id="username" required>
+        <label> الهاتف *</label>
+        <input type="tel" id="phone" required pattern="^01[0125][0-9]{8}$">
+        <label> العنوان *</label>
+        <textarea id="address" required rows="2"></textarea>
+        
+        <label for="flowerColor">اختر لون الورود </label>
+        <input type="color" id="flowerColor" name="flowerColor" >
+    
+        <label> نوع الباقة *</label>
+        <select id="bouquetType" required>
+            <option value="">-- اختر النوع --</option>
+            <option value="satin">ستان</option>
+            <option value="foam">فوم</option>
+            <option value="artificial">صناعي</option>
+            <option value="neon">نيون</option>
+            <option value="wedding">زفاف</option>
+            <option value="memory">تذكارية</option>
+            <option value="eid">عيدية</option>
+        </select>
+        <label> عدد الورود</label>
+        <input type="number" id="quantity" min="1" max="100" value="1">
+          <label for="quantity">الكمية  </label>
+        <input type="number" id="quantity" name="quantity" min="0" max="1000" value="0">
+
+        <label> تفاصيل إضافية</label>
+        <textarea id="details" rows="3" placeholder="أي تفاصيل إضافية..."></textarea>
+        <!-- حاوية لزر رفع الملف -->
+<div class="file-upload-wrapper">
+    <!-- هذا هو الزر الأصلي ولكن مخفي -->
+    <input type="file" id="fileInput" class="file-input" accept="image/*">
+    
+    <!-- هذا هو الزر الجديد الظاهر -->
+    <label for="fileInput" class="custom-file-btn">
+        <span class="icon"></span> اختر صورة
+    </label>
+    
+    <!-- هذا النص سيظهر اسم الملف بعد اختياره -->
+    <span id="fileName" class="file-name">لم يتم اختيار ملف</span>
+</div>
+            <input type="submit" value=" إرسال الطلب">
+            <input type="reset" value=" إعادة تعيين">
+        </div>
+    </form>
+
+    <!-- ========== قسم التقييم بالنجوم (بعد الفورم) ========== -->
+    <div class="reviews-section">
+        <h2><i class="fas fa-star"></i> تقييم العملاء</h2>
+        
+        <div class="average-rating" id="averageRating">
+            <div class="big-stars" id="avgStarsDisplay">☆☆☆☆☆</div>
+            <div class="rating-value" id="avgRatingValue">0.0</div>
+            <div>من 5 نجوم</div>
+            <div id="totalReviews">0 تقييم</div>
+        </div>
+
+        <div class="rating-container">
+            <h3> قيمينا </h3>
+            <div class="stars-container" id="starRatingContainer">
+                <i class="fas fa-star star" data-value="1"></i>
+                <i class="fas fa-star star" data-value="2"></i>
+                <i class="fas fa-star star" data-value="3"></i>
+                <i class="fas fa-star star" data-value="4"></i>
+                <i class="fas fa-star star" data-value="5"></i>
+            </div>
+            <div class="rating-text" id="ratingText">اضغط على النجمة لتقييمنا</div>
+        </div>
+
+        <div class="review-form">
+            <h3 style="margin-top: 0;"> اتركي تعليقك</h3>
+            <input type="text" id="reviewerName" placeholder="اسمك">
+            <textarea id="reviewComment" rows="3" placeholder="شاركينا تجربتك مع سارلنغ..."></textarea>
+            <button class="submit-review-btn" onclick="submitReview()"> إرسال التقييم</button>
+        </div>
+
+        <div class="reviews-list" id="reviewsList">
+            <p style="text-align: center; color: var(--text-light);">لا توجد تقييمات بعد. كوني أول من يقيم! </p>
+        </div>
+    </div>
+
+    <!-- ========== أقسام المعلومات ========== -->
+    <div class="info-section">
+        <h3><i class="fas fa-info-circle"></i> معلومات عنا</h3>
+        <p><strong>نحن في SARLING متخصصون في تصميم وبيع باقات الورد بأنواعها، نسعى لتقديم أجمل وأفخم باقات الورد لعملائنا الكرام</strong></p>
+    </div>
+
+    <div class="info-section">
+        <h3><i class="fas fa-bullseye"></i> مضموننا</h3>
+        <p><strong>نهدف أن نكون الخيار الأول لعملائنا من خلال:<br> تقديم تصاميم فريدة ومبتكرة<br> خدمة عملاء متميزة<br> توصيل سريع وموثوق</strong></p>
+    </div>
+
+    <!-- زر التواصل -->
+    <div style="text-align: center;">
+        <a href="https://www.facebook.com/profile.php?id=61573396179122" target="_blank" class="btn-primary">
+            <i class="fab fa-facebook"></i> تواصلي معنا على فيسبوك
+        </a>
+    </div>
+
+    <!-- الشعار -->
+    <div style="text-align: center; margin: 30px 0;">
+        <img src="images/sarling.png" alt="شعار سارلنغ" height="250" width="250" style="border-radius: 50%; box-shadow: var(--shadow-hover); border: 3px solid var(--accent-pink);">
+    </div>
+
+    <!-- اقتباس ختامي -->
+    <h3><em><q>سارلنغ ..... حيث تبدأ الفكرة بهدوء وتكتمل بثقة</q></em></h3>
+
+    <audio id="backgroundAudio" preload="auto" style="display: none;">
+        <source src="ved.mp3/ttsreader_file.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // ========== منتجات الكتالوج ==========
+        const products = [
+            { id: 1, name: "باقة ورد ستان كلاسيك", category: "satin", price: "250", img: "images/IMG-20250921-WA0025.jpg", desc: "باقة أنيقة من الستان" },
+            { id: 2, name: "باقة ورد ستان فاخرة", category: "satin", price: "350", img: "images/IMG-20250929-WA0144.jpg", desc: "تصميم مميز بألوان متدرجة" },
+            { id: 3, name: "باقة ورد ستان رومانسية", category: "satin", price: "280", img: "images/IMG-20251220-WA0064.jpg", desc: "مناسبة للهدايا والمناسبات" },
+            { id: 4, name: "باقة ورد ستان ملكية", category: "satin", price: "450", img: "images/IMG-20251225-WA0322.jpg", desc: "باقة فاخرة بتصميم عصري" },
+            { id: 5, name: "باقة ورد ستان أنيقة", category: "satin", price: "300", img: "images/IMG-20251225-WA0012.jpg", desc: "لون مميز وتنسيق رائع" },
+            { id: 6, name: "باقة ورد ستان هدية", category: "satin", price: "220", img: "images/IMG-20251122-WA0199.jpg", desc: "هدية مثالية للأحبة" },
+            { id: 7, name: "باقة ورد فوم ناعمة", category: "foam", price: "180", img: "images/IMG-20251025-WA0084.jpg", desc: "باقة فوم بألوان زاهية" },
+            { id: 8, name: "باقة ورد فوم ساحرة", category: "foam", price: "200", img: "images/IMG-20251030-WA0009.jpg", desc: "تصميم جذاب يدوم طويلاً" },
+            { id: 9, name: "باقة ورد فوم مميزة", category: "foam", price: "230", img: "images/WhatsApp Image 2026-01-10 at 11.09.19 PM.jpeg", desc: "مناسبة للديكور المنزلي" },
+            { id: 10, name: "باقة ورد فوم راقية", category: "foam", price: "260", img: "images/WhatsApp Image 2026-01-10 at 11.11.22 PM.jpeg", desc: "تصميم راقي بألوان متناسقة" },
+            { id: 11, name: "باقة ورد فوم أنيقة", category: "foam", price: "240", img: "images/WhatsApp Image 2026-01-10 at 11.11.23 PM.jpeg", desc: "أناقة لا تضاهى" },
+            { id: 12, name: "باقة ورد فوم فاخرة", category: "foam", price: "290", img: "images/IMG-20251007-WA0062.jpg", desc: "باقة فاخرة بتصميم عصري" },
+            { id: 13, name: "باقة ورد صناعي أنيقة", category: "artificial", price: "150", img: "images/IMG-20251015-WA0002.jpg", desc: "ورد صناعي عالي الجودة" },
+            { id: 14, name: "باقة ورد صناعي فاخرة", category: "artificial", price: "190", img: "images/IMG-20251015-WA0001.jpg", desc: "تصميم عصري وجذاب" },
+            { id: 15, name: "باقة ورد صناعي مميزة", category: "artificial", price: "170", img: "images/e52f80aecb4034eda59d33a84e69ce6a.jpg", desc: "تصميم فريد" },
+            { id: 16, name: "باقة ورد صناعي كلاسيك", category: "artificial", price: "160", img: "images/88350d951500d16f8424f7c6405738b4.jpg", desc: "كلاسيكية وأناقة" },
+            { id: 17, name: "باقة نيون مضيئة", category: "neon", price: "320", img: "images/WhatsApp Image 2026-01-10 at 11.27.15 PM.jpeg", desc: "باقة نيون مميزة" },
+            { id: 18, name: "باقة نيون شخصيات", category: "neon", price: "380", img: "images/WhatsApp Image 2026-01-10 at 11.27.15 PM (2).jpeg", desc: "بتصميم شخصيات كرتونية" },
+            { id: 19, name: "باقة عيدية مميزة", category: "eid", price: "200", img: "images/IMG-20251114-WA0160.jpg", desc: "مناسبة لأعياد الميلاد" },
+            { id: 20, name: "باقة عيدية فاخرة", category: "eid", price: "280", img: "images/IMG-20251224-WA0330.jpg", desc: "تصميم احتفالي رائع" },
+            { id: 21, name: "باقة تذكارية", category: "memory", price: "250", img: "images/IMG-20251127-WA0099.jpg", desc: "لحفظ الذكريات الجميلة" },
+            { id: 22, name: "باقة زفاف كلاسيك", category: "wedding", price: "500", img: "images/IMG-20251130-WA0375.jpg", desc: "باقة العروس المثالية" },
+            { id: 23, name: "باقة زفاف فاخرة", category: "wedding", price: "650", img: "images/IMG-20251130-WA0376.jpg", desc: "تصميم أنيق للمناسبات" },
+            { id: 24, name: "باقة زفاف ملكية", category: "wedding", price: "750", img: "images/IMG-20251130-WA0377.jpg", desc: "أفخم تصميم للعرائس" }
+        ];
+
+        let currentFilter = 'all';
+        let currentPage = 1;
+        const itemsPerPage = 8;
+
+        // ========== التقييمات ==========
+        let reviews = JSON.parse(localStorage.getItem('sarlinReviews')) || [];
+        let currentRating = 0;
+
+        function saveReviews() {
+            localStorage.setItem('sarlinReviews', JSON.stringify(reviews));
+        }
+
+        function updateStars(selectedValue) {
+            document.querySelectorAll('.star').forEach(star => {
+                const starValue = parseInt(star.getAttribute('data-value'));
+                if (starValue <= selectedValue) {
+                    star.classList.add('selected');
+                } else {
+                    star.classList.remove('selected');
+                }
+            });
+            const ratingTexts = {1: '💔 سيء جداً', 2: '🙁 ليس جيداً', 3: '😐 جيد', 4: '😊 جيد جداً', 5: '❤️ ممتاز!'};
+            document.getElementById('ratingText').innerHTML = ratingTexts[selectedValue] || 'اضغط على النجمة لتقييمنا';
+        }
+
+        // تفعيل نجوم التقييم
+        document.querySelectorAll('.star').forEach(star => {
+            star.addEventListener('click', function() {
+                currentRating = parseInt(this.getAttribute('data-value'));
+                updateStars(currentRating);
+            });
+            star.addEventListener('mouseenter', function() {
+                const val = parseInt(this.getAttribute('data-value'));
+                document.querySelectorAll('.star').forEach(s => {
+                    if (parseInt(s.getAttribute('data-value')) <= val) {
+                        s.style.color = '#ffc107';
+                    } else {
+                        s.style.color = '#e4e5e9';
+                    }
+                });
+            });
+            star.addEventListener('mouseleave', function() {
+                updateStars(currentRating);
+            });
+        });
+
+        function submitReview() {
+            const name = document.getElementById('reviewerName').value.trim();
+            const comment = document.getElementById('reviewComment').value.trim();
+            
+            if (currentRating === 0) {
+                alert('⭐ من فضلك قيمي بالنجوم أولاً!');
+                return;
+            }
+            if (!name) {
+                alert('✏️ من فضلك اكتبي اسمك');
+                return;
+            }
+            if (!comment) {
+                alert('💬 من فضلك اكتبي تعليقك');
+                return;
+            }
+            
+            const newReview = {
+                id: Date.now(),
+                name: name,
+                rating: currentRating,
+                comment: comment,
+                date: new Date().toLocaleDateString('ar-EG')
+            };
+            
+            reviews.unshift(newReview);
+            saveReviews();
+            displayReviews();
+            updateAverageRating();
+            
+            document.getElementById('reviewerName').value = '';
+            document.getElementById('reviewComment').value = '';
+            currentRating = 0;
+            updateStars(0);
+            
+            const alertDiv = document.getElementById('formAlert');
+            alertDiv.textContent = '✅ شكراً لتقييمك! نحن سعداء برأيك 💕';
+            alertDiv.className = 'alert success';
+            alertDiv.style.display = 'block';
+            setTimeout(() => alertDiv.style.display = 'none', 3000);
+        }
+
+        function displayReviews() {
+            const container = document.getElementById('reviewsList');
+            if (reviews.length === 0) {
+                container.innerHTML = '<p style="text-align: center; color: var(--text-light);">لا توجد تقييمات بعد. كوني أول من يقيم! 💕</p>';
+                return;
+            }
+            
+            container.innerHTML = reviews.map(review => `
+                <div class="review-item">
+                    <div class="review-header">
+                        <span class="review-name">🌸 ${escapeHtml(review.name)}</span>
+                        <span class="review-stars">${'★'.repeat(review.rating)}${'☆'.repeat(5-review.rating)}</span>
+                        <span class="review-date">${review.date}</span>
+                    </div>
+                    <div class="review-comment">💬 ${escapeHtml(review.comment)}</div>
+                </div>
+            `).join('');
+        }
+
+        function updateAverageRating() {
+            if (reviews.length === 0) {
+                document.getElementById('avgStarsDisplay').innerHTML = '☆☆☆☆☆';
+                document.getElementById('avgRatingValue').innerHTML = '0.0';
+                document.getElementById('totalReviews').innerHTML = '0 تقييم';
+                return;
+            }
+            const sum = reviews.reduce((acc, r) => acc + r.rating, 0);
+            const avg = sum / reviews.length;
+            const fullStars = Math.floor(avg);
+            const halfStar = avg % 1 >= 0.5;
+            let starsHtml = '★'.repeat(fullStars);
+            if (halfStar) starsHtml += '½';
+            starsHtml += '☆'.repeat(5 - Math.ceil(avg));
+            document.getElementById('avgStarsDisplay').innerHTML = starsHtml;
+            document.getElementById('avgRatingValue').innerHTML = avg.toFixed(1);
+            document.getElementById('totalReviews').innerHTML = `${reviews.length} تقييم`;
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // ========== الكتالوج ==========
+        function getCategoryName(cat) {
+            const names = { satin: 'ستان', foam: 'فوم', artificial: 'صناعي', neon: 'نيون', eid: 'عيدية', memory: 'تذكارية', wedding: 'زفاف' };
+            return names[cat] || cat;
+        }
+
+        function displayProducts() {
+            let filtered = currentFilter === 'all' ? products : products.filter(p => p.category === currentFilter);
+            document.getElementById('productsCount').innerHTML = `✨ عرض ${filtered.length} منتج ✨`;
+            const totalPages = Math.ceil(filtered.length / itemsPerPage);
+            const start = (currentPage - 1) * itemsPerPage;
+            const paginated = filtered.slice(start, start + itemsPerPage);
+            
+            document.getElementById('catalogGrid').innerHTML = paginated.map(p => `
+                <div class="product-card" onclick="openModal('${p.img}')">
+                    <div class="product-image"><img src="${p.img}" alt="${p.name}" onerror="this.src='images/8.png'"><div class="product-badge">✨ جديد</div></div>
+                    <div class="product-info">
+                        <h3 class="product-title">${p.name}</h3>
+                        <span class="product-category">${getCategoryName(p.category)}</span>
+                        <div class="product-price">${p.price} <span>جنيه</span></div>
+                        <p class="product-desc">${p.desc}</p>
+                        <button class="btn-order" onclick="event.stopPropagation(); addToOrder('${p.name}', ${p.price})">🛒 اطلب الآن</button>
+                    </div>
+                </div>
+            `).join('');
+            
+            let pagesHtml = '';
+            for (let i = 1; i <= totalPages; i++) {
+                pagesHtml += `<button class="page-btn ${i === currentPage ? 'active' : ''}" data-page="${i}">${i}</button>`;
+            }
+            document.getElementById('pagination').innerHTML = pagesHtml;
+            document.querySelectorAll('.page-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    currentPage = parseInt(this.getAttribute('data-page'));
+                    displayProducts();
+                    window.scrollTo({ top: document.querySelector('.catalog-section').offsetTop - 50, behavior: 'smooth' });
+                });
+            });
+        }
+
+        window.openModal = function(imgSrc) {
+            document.getElementById('modalImage').src = imgSrc;
+            document.getElementById('imageModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.addToOrder = function(name, price) {
+            const details = document.getElementById('details');
+            details.value = details.value + `\n📦 طلبت: ${name} - 💰 ${price} جنيه`;
+            document.getElementById('username').scrollIntoView({ behavior: 'smooth' });
+            const alertDiv = document.getElementById('formAlert');
+            alertDiv.textContent = `✅ تم إضافة "${name}" إلى نموذج الطلب`;
+            alertDiv.className = 'alert success';
+            alertDiv.style.display = 'block';
+            setTimeout(() => alertDiv.style.display = 'none', 2000);
+        };
+
+        // أزرار الترشيح
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                currentFilter = this.getAttribute('data-filter');
+                currentPage = 1;
+                displayProducts();
+            });
+        });
+
+        // المودال
+        document.getElementById('modalClose').onclick = () => {
+            document.getElementById('imageModal').classList.remove('active');
+            document.body.style.overflow = '';
+        };
+        document.getElementById('imageModal').onclick = (e) => {
+            if (e.target === document.getElementById('imageModal')) {
+                document.getElementById('imageModal').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        };
+
+        // زر العودة للأعلى
+        window.onscroll = () => {
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 300) btn.classList.add('visible');
+            else btn.classList.remove('visible');
+        };
+        document.getElementById('backToTop').onclick = (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        // الصوت
+        const audio = document.getElementById('backgroundAudio');
+        let played = false;
+        function playOnce() { if (!played && audio) { audio.play().catch(e=>{}); played = true; } }
+        document.addEventListener('click', playOnce);
+        document.addEventListener('touchstart', playOnce);
+
+        // النموذج
+        document.getElementById('orderForm').onsubmit = (e) => {
+            e.preventDefault();
+            const username = document.getElementById('username').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const address = document.getElementById('address').value.trim();
+            if (username.length < 3) return alert('⚠️ اسم العميل يجب أن يكون 3 أحرف على الأقل');
+            if (!phone.match(/^01[0125][0-9]{8}$/)) return alert('⚠️ رقم الهاتف غير صحيح');
+            if (address.length < 5) return alert('⚠️ يرجى إدخال العنوان كاملاً');
+            alert('✅ تم استلام طلبك بنجاح! سنتواصل معك قريباً');
+            e.target.reset();
+        };
+
+        // نحدد العناصر
+        const fileInput = document.getElementById('fileInput');
+        const fileNameSpan = document.getElementById('fileName');
+
+        // نستمع لحدث التغيير (عندما يختار المستخدم ملف)
+        fileInput.addEventListener('change', function() {
+            if (this.files && this.files.length > 0) {
+                // إذا تم اختيار ملف، اعرض اسمه
+                fileNameSpan.textContent = this.files[0].name;
+                fileNameSpan.style.color = "#2d5a4e"; // تغيير لون النص ليكون ملفتًا
+                fileNameSpan.style.fontWeight = "bold";
+            } else {
+                // إذا ألغى الاختيار، أعد النص الافتراضي
+                fileNameSpan.textContent = "لم يتم اختيار ملف";
+                fileNameSpan.style.color = "#666";
+                fileNameSpan.style.fontWeight = "normal";
+            }
+        });
+
+        // تشغيل الكتالوج والتقييمات
+        displayProducts();
+        displayReviews();
+        updateAverageRating();
+    </script>
+</body>
+</html>
